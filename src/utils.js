@@ -116,3 +116,27 @@ function newFunction38() {
 }
 
 module.exports = { formatData, validateInput };
+
+
+// Utility functions for MusicPlayer
+
+function formatData(data) {
+    if (typeof data === 'string') {
+        return data.trim().toUpperCase();
+    }
+    return data;
+}
+
+function validateInput(value) {
+    if (value === null || value === undefined) {
+        throw new Error('Value cannot be null');
+    }
+    return true;
+}
+
+// Update 40
+function newFunction40() {
+    return 40;
+}
+
+module.exports = { formatData, validateInput };
